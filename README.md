@@ -17,9 +17,9 @@ The Wi-Fi part, and the link between the two chips, aren't built. See [DESIGN.md
 
 | | |
 |---|---|
-| `mac-se-monitor` | The server. Gets the data, draws the show, and sends it live to every screen. [On GitHub](https://github.com/andyhomecode/mac-se-monitor) |
+| [`mac-se-monitor`](https://github.com/andyhomecode/mac-se-monitor) | The server. Gets the data, draws the show, and sends it live to every screen |
 | **`mac-se-analog`** | This one: the Mac's own screen |
-| `mac-se-keyboard` | The keypad with two knobs, and the little console with an LCD |
+| [`mac-se-keyboard`](https://github.com/andyhomecode/mac-se-keyboard) | The keypad with two knobs, and the little console with an LCD |
 
 This was part of `mac-se-monitor` until December 28, 2026, and everything that was ever done to it there is in this one's history.
 
