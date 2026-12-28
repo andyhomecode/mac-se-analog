@@ -1,0 +1,8 @@
+# Gowin build output
+impl/
+*.gprj.user.bak
+
+# FPGA build output
+fpga/build/
+
+.DS_Store
